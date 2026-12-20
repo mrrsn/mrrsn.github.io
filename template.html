@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$pagetitle$</title>
+$if(description)$
+<meta name="description" content="$description$">
+$endif$
+$if(canonical)$
+<link rel="canonical" href="$canonical$">
+$endif$
+$if(mdpath)$
+<link rel="alternate" type="text/markdown" href="$mdpath$" title="Markdown source">
+$endif$
+$if(site-name)$
+<meta property="og:site_name" content="$site-name$">
+$endif$
+<meta property="og:title" content="$pagetitle$">
+$if(description)$
+<meta property="og:description" content="$description$">
+$endif$
+$if(canonical)$
+<meta property="og:url" content="$canonical$">
+$endif$
+$if(home)$
+<meta property="og:type" content="website">
+$else$
+<meta property="og:type" content="article">
+$endif$
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="$pagetitle$">
+$if(description)$
+<meta name="twitter:description" content="$description$">
+$endif$
+$for(css)$
+<link rel="stylesheet" href="$css$">
+$endfor$
+$for(header-includes)$
+$header-includes$
+$endfor$
+</head>
+<body$if(home)$ class="home"$endif$>
+<main>
+$if(image)$
+<img class="portrait" src="$image$" alt="$title$">
+$endif$
+$if(title)$
+<h1 class="title">$title$</h1>
+$endif$
+$body$
+$if(links)$
+<nav class="links">
+$for(links)$
+<a href="$links.url$"$if(links.external)$ target="_blank" rel="noopener"$endif$>$links.label$</a>
+$endfor$
+</nav>
+$endif$
+$if(home)$
+<footer class="site-footer">
+<p>Built from <a href="https://github.com/markdownhomepage/markdownhomepage.github.io">markdownhomepage</a></p>
+</footer>
+$endif$
+</main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Site-wide settings. Passed to pandoc on every build.
+# Page frontmatter overrides anything set here.
+
+# Production URL, no trailing slash. Used for canonical links, og:url, and sitemap.xml.
+url: https://mrrsn.github.io
+
+# Shown in og:site_name.
+site-name: mrrsn
